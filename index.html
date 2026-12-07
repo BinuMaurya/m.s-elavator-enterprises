@@ -1020,6 +1020,93 @@ header{z-index:5}
         .contact-details-list a { color:#25D366; text-decoration:none; font-weight:700; }
         .contact-details-list a:hover { text-decoration:underline; }
         @media(max-width:768px) { .nav-whatsapp-btn { margin:8px 0 0; } .whatsapp-float { right:14px; bottom:14px; padding:12px 15px; } }
+
+/* Premium hero typography and responsive alignment refinement */
+.hero { min-height: 760px; height: min(100vh, 940px); }
+.hero-content {
+    width: min(100%, 1120px);
+    max-width: 1120px;
+    padding: 145px 6% 70px;
+    margin: 0;
+}
+.hero-content .tagline {
+    margin-bottom: 22px;
+    font-size: .78rem;
+    letter-spacing: 3.2px;
+    color: #ffad5a;
+}
+.hero-content h1.company-hero-title {
+    max-width: 100%;
+    font-size: clamp(2.8rem, 4.2vw, 4.35rem);
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    font-weight: 850;
+    margin: 0 0 24px;
+    text-wrap: balance;
+}
+.hero-content h1.company-hero-title span {
+    display: block;
+    color: #ffad5a;
+    font-size: .78em;
+    line-height: 1.16;
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+}
+.hero-content > p {
+    max-width: 760px;
+    font-size: clamp(1rem, 1.15vw, 1.12rem);
+    line-height: 1.75;
+    margin: 0 0 30px;
+}
+.hero-content .btn-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+.hero-content .btn-primary {
+    width: auto;
+    min-width: 205px;
+    padding: 15px 25px;
+    border-radius: 6px;
+}
+.hero-content .hero-secondary-btn {
+    margin: 0;
+    border-color: rgba(255,255,255,.65);
+}
+@media (max-width: 1100px) {
+    .hero-content { max-width: 900px; padding-top: 150px; }
+    .hero-content h1.company-hero-title { font-size: clamp(2.6rem, 5vw, 3.7rem); }
+    .hero-content h1.company-hero-title span { font-size: .72em; }
+}
+@media (max-width: 700px) {
+    .hero { min-height: 760px; height: auto; }
+    .hero-content { width: 100%; padding: 155px 6% 100px; }
+    .hero-content .tagline { font-size: .68rem; letter-spacing: 2px; margin-bottom: 17px; }
+    .hero-content h1.company-hero-title {
+        font-size: clamp(2.15rem, 9.4vw, 3.1rem);
+        line-height: 1.12;
+        letter-spacing: -1.1px;
+        margin-bottom: 20px;
+    }
+    .hero-content h1.company-hero-title span {
+        font-size: .68em;
+        line-height: 1.2;
+        letter-spacing: -.7px;
+        white-space: normal;
+        max-width: 100%;
+    }
+    .hero-content > p { font-size: .98rem; line-height: 1.65; margin-bottom: 25px; }
+    .hero-content .btn-group { flex-direction: column; align-items: stretch; gap: 12px; }
+    .hero-content .btn-primary { width: 100%; min-width: 0; }
+}
+@media (max-width: 380px) {
+    .hero-content h1.company-hero-title { font-size: 2rem; }
+    .hero-content h1.company-hero-title span { font-size: .66em; }
+}
+
 </style>
 </head>
 <body>
