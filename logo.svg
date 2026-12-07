@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-labelledby="title">
+<title id="title">CITEX Infratech Automation Private Limited</title>
+<rect width="900" height="270" fill="white" opacity="0"/>
+<path d="M55 140 C65 30 190 0 300 42 C225 20 130 60 118 137 C106 205 188 231 278 195 C190 258 48 226 55 140Z" fill="#07549a"/>
+<path d="M85 145 C92 78 170 45 246 68 C177 63 126 98 125 150 C125 185 162 203 211 197 C137 220 77 195 85 145Z" fill="none" stroke="#fff" stroke-width="8"/>
+<path d="M255 112 C390 12 555 0 700 25 C570 0 430 35 255 112Z" fill="#e87513"/>
+<text x="300" y="178" font-family="Arial,Helvetica,sans-serif" font-size="142" font-weight="900" letter-spacing="-8" fill="#092e60">ITEX</text>
+<path d="M655 178 L730 90 L775 90 L700 178Z" fill="#e87513"/>
+<text x="786" y="65" font-family="Arial,sans-serif" font-size="28" fill="#111">®</text>
+<text x="60" y="225" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="900" letter-spacing="1" fill="#092e60">INFRATECH AUTOMATION</text>
+<path d="M60 244 H205 M695 244 H840" stroke="#092e60" stroke-width="3"/>
+<text x="450" y="260" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="8" fill="#092e60">PRIVATE LIMITED</text>
+</svg>
