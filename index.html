@@ -1010,6 +1010,16 @@ header{z-index:5}
 @media(max-width:900px){.citex-process-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.citex-industry-grid,.citex-why-grid{grid-template-columns:1fr}.citex-project-proof{grid-template-columns:1fr}.citex-quality{grid-template-columns:1fr;padding:58px 5%}.citex-process-grid{grid-template-columns:1fr}.hero-secondary-btn{margin:12px 0 0}}
 
+
+        /* CITEX WhatsApp contact integration */
+        .nav-whatsapp-btn { background:#25D366; color:#062b19; box-shadow:0 8px 22px rgba(37,211,102,.22); }
+        .nav-whatsapp-btn:hover { background:#42e477; box-shadow:0 10px 26px rgba(37,211,102,.3); }
+        .whatsapp-float { position:fixed; right:22px; bottom:22px; z-index:9999; display:inline-flex; align-items:center; gap:10px; padding:14px 19px; border-radius:999px; background:#25D366; color:#062b19; text-decoration:none; font-weight:800; box-shadow:0 10px 30px rgba(0,0,0,.35); transition:transform .2s ease, box-shadow .2s ease; }
+        .whatsapp-float:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(37,211,102,.3); }
+        .whatsapp-float .wa-icon { font-size:1.35rem; line-height:1; }
+        .contact-details-list a { color:#25D366; text-decoration:none; font-weight:700; }
+        .contact-details-list a:hover { text-decoration:underline; }
+        @media(max-width:768px) { .nav-whatsapp-btn { margin:8px 0 0; } .whatsapp-float { right:14px; bottom:14px; padding:12px 15px; } }
 </style>
 </head>
 <body>
@@ -1046,6 +1056,7 @@ header{z-index:5}
                 <!-- Mobile Menu Button -->
                 <button class="menu-toggle-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
             </nav>
+            <a class="nav-whatsapp-btn" href="https://wa.me/918600499004?text=Hello%20CITEX%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with CITEX on WhatsApp">WhatsApp Us</a>
         </header>
 
         <div class="hero-content">
@@ -1380,13 +1391,14 @@ header{z-index:5}
                 </p>
                 <div class="contact-details-list">
                     <p><strong>📍 Corporate Base:</strong> India</p>
+                    <p><strong>📞 WhatsApp / Call:</strong> <a href="https://wa.me/918600499004" target="_blank" rel="noopener">+91 86004 99004</a></p>
                     <p><strong>✉️ Administrative Inbox:</strong> contact@msenterprises.com</p>
                     <p><strong>⚡ Emergency Breakdown Response:</strong> Available 24/7</p>
                 </div>
             </div>
 
             <div class="contact-form-box">
-                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Inquiry submitted successfully!');">
+                <form id="citexWhatsAppForm" action="#" method="POST">
                     <div class="input-group">
                         <label for="name">Full Name / Enterprise Label</label>
                         <input type="text" id="name" required placeholder="Enter name">
@@ -1424,6 +1436,9 @@ header{z-index:5}
         <span class="lightbox-close">&times;</span>
         <img class="lightbox-content" id="lightboxImg">
     </div>
+
+
+    <a class="whatsapp-float" href="https://wa.me/918600499004?text=Hello%20CITEX%2C%20I%20am%20interested%20in%20your%20engineering%20services." target="_blank" rel="noopener" aria-label="Chat with CITEX on WhatsApp"><span class="wa-icon">◉</span><span>Chat on WhatsApp</span></a>
 
     <footer>
         <p>&copy; 2026 CITEX INFRATECH AUTOMATION PRIVATE LIMITED | Engineering • Infrastructure • Automation. All Rights Reserved.</p>
@@ -1470,6 +1485,20 @@ header{z-index:5}
                 closeLightbox();
             }
         });
+        // Send website enquiries directly to the official CITEX WhatsApp number.
+        const citexForm = document.getElementById('citexWhatsAppForm');
+        if (citexForm) {
+            citexForm.addEventListener('submit', (event) => {
+                event.preventDefault();
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const solutionSelect = document.getElementById('solution');
+                const solution = solutionSelect.options[solutionSelect.selectedIndex].text;
+                const message = document.getElementById('msg').value.trim();
+                const enquiry = 'Hello CITEX, I would like to enquire about your services.\n\nName: ' + name + '\nEmail: ' + email + '\nService Required: ' + solution + '\nProject Details: ' + (message || 'Please contact me to discuss the requirements.');
+                window.open('https://wa.me/918600499004?text=' + encodeURIComponent(enquiry), '_blank', 'noopener,noreferrer');
+            });
+        }
     </script>
 </body>
 </html>
