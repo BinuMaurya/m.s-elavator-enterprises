@@ -1385,7 +1385,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     header { position:absolute; }
 }
 
+
+/* CITEX FAQ, contact and profile finishing */
+.citex-contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.citex-contact-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 17px;border-radius:9px;text-decoration:none;font-weight:800}.citex-call-link{background:#fff;color:#092e60;border:1px solid #d8e2ef}.citex-email-link{background:#ed861f;color:#fff}.citex-map-card{margin-top:24px;padding:20px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.045)}.citex-map-card p{color:#c8d5e5;line-height:1.65}.citex-map-card a{color:#ffad5a;font-weight:800;text-decoration:none}.citex-faq{padding:78px 6%;background:#f3f6fa}.citex-faq-inner{max-width:1000px;margin:auto}.citex-faq details{margin:12px 0;padding:18px 20px;border:1px solid #dce4ee;border-radius:12px;background:#fff}.citex-faq summary{cursor:pointer;color:#092e60;font-weight:800;line-height:1.45}.citex-faq details p{color:#617287;line-height:1.7;margin:12px 0 0}.citex-profile-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1200px;margin:0 auto 30px;padding:22px 26px;border-radius:16px;background:linear-gradient(120deg,#08264b,#124d83);color:white}.citex-profile-cta p{margin:5px 0 0;color:#d7e4f3}.citex-profile-cta a{padding:12px 18px;border-radius:8px;background:#ed861f;color:white;text-decoration:none;font-weight:800}@media(max-width:650px){.citex-faq{padding:58px 5%}.citex-profile-cta{margin:0 5% 24px;padding:19px;align-items:stretch;flex-direction:column}.citex-profile-cta a{text-align:center}.citex-contact-actions{display:grid;grid-template-columns:1fr}.citex-contact-actions a{width:100%}}
 </style>
+<meta name="description" content="CITEX INFRATECH AUTOMATION PRIVATE LIMITED provides engineering, elevators, automated parking, fabrication, automation, EPC and maintenance solutions in India.">
 </head>
 <body>
 
@@ -1416,7 +1420,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
                     <li><a href="#gallery">Site Photos</a></li>
                     <li><a href="#about">About Us</a></li>
                     <li><a href="#team-hierarchy">Our Team</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+<li><a href="#contact">Contact Us</a></li>
                 </ul>
                 <!-- Mobile Menu Button -->
                 <button class="menu-toggle-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="menuLinks" aria-expanded="false">☰</button>
@@ -1722,7 +1727,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </section>
 <!-- END OF UPDATED TEAM HIERARCHY SECTION -->
 
-    <!-- CONTACT SECTION -->
+    
+<section class="citex-profile-cta" aria-label="Company profile download"><div><strong>Know CITEX better</strong><p>Explore our company overview, engineering services and project approach.</p></div><a href="company-profile.html">View / Download Company Profile</a></section>
+<!-- CONTACT SECTION -->
     <section class="contact-section" id="contact">
         <div class="section-title-box">
             <span class="sub-title">Get In Touch</span>
@@ -1744,7 +1751,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
                 </div>
             </div>
 
-            <div class="contact-form-box">
+            <div class="citex-contact-actions"><a class="citex-call-link" href="tel:+918600499004">Call +91 86004 99004</a><a class="citex-email-link" href="mailto:surajmishra@citex.com">Email CITEX</a></div><div class="citex-map-card"><strong>Registered office state</strong><p>Maharashtra, India. Please confirm the exact office address with CITEX before visiting.</p><a href="https://www.google.com/maps/search/?api=1&query=CITEX+INFRATECH+AUTOMATION+PRIVATE+LIMITED+Maharashtra+India" target="_blank" rel="noopener">Search CITEX on Google Maps</a></div><div class="contact-form-box">
                 <form id="citexWhatsAppForm" action="#" method="POST">
                     <div class="input-group">
                         <label for="name">Full Name / Enterprise Label</label>
@@ -1778,7 +1785,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         </div>
     </section>
 
-    <!-- LIGHTBOX CONTAINER -->
+    
+<section class="citex-faq" id="faq"><div class="citex-faq-inner"><div class="section-title-box"><span class="sub-title">HELP & INFORMATION</span><h2>Frequently Asked Questions</h2><div class="title-line"></div><p>Quick answers about CITEX services and project enquiries.</p></div><details><summary>Which engineering services does CITEX provide?</summary><p>CITEX lists services across elevators and lifts, automated parking, escalators, fabrication, industrial and mechanical works, electrical and automation, EPC consultancy, maintenance and engineering products.</p></details><details><summary>How can I request a project quotation?</summary><p>Use the enquiry form. After submitting, your details will be prepared in a WhatsApp message to CITEX at +91 86004 99004 for follow-up.</p></details><details><summary>Can I enquire about maintenance or AMC?</summary><p>Yes. Select Maintenance, AMC & Spare Parts in the enquiry form and share your equipment type and support requirements.</p></details><details><summary>Where can I view the company profile?</summary><p>Use the View / Download Company Profile link to open the printable profile and save it as PDF from your browser.</p></details></div></section>
+<!-- LIGHTBOX CONTAINER -->
     <div id="lightbox" class="lightbox">
         <span class="lightbox-close">&times;</span>
         <img class="lightbox-content" id="lightboxImg">
