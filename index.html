@@ -946,6 +946,24 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
 .hero-content h1{color:#ffffff;text-shadow:0 3px 16px rgba(0,0,0,.88),0 1px 3px rgba(0,0,0,.7)}
 .hero-content h1 span{color:#ffad66}
 
+
+/* CITEX services catalogue */
+.citex-services-section{padding:80px 6%;background:#f3f6fa;color:#172b45}
+.services-intro{max-width:820px;margin:18px auto 0;color:#52657c;line-height:1.75;text-align:center}
+.citex-services-grid{max-width:1200px;margin:42px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.citex-service-card{background:#fff;border:1px solid #dce4ee;border-top:3px solid #e87513;border-radius:14px;padding:26px 24px;box-shadow:0 10px 28px rgba(9,46,96,.07);transition:transform .2s ease,box-shadow .2s ease}
+.citex-service-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(9,46,96,.12)}
+.service-icon{width:52px;height:52px;border-radius:12px;background:#edf3fa;display:grid;place-items:center;font-size:27px;margin-bottom:16px}
+.citex-service-card h3{color:#092e60;font-size:20px;margin:0 0 10px}
+.citex-service-card p{color:#52657c;line-height:1.65;margin:0 0 12px}
+.citex-service-card ul{padding-left:19px;margin:0;color:#31465f;line-height:1.8}
+.citex-service-card li::marker{color:#e87513}
+.services-cta{max-width:1200px;margin:36px auto 0;padding:25px 28px;border-radius:14px;background:#092e60;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.services-cta p{margin:0;font-size:18px;font-weight:600}
+.services-cta .btn-primary{display:inline-block;text-decoration:none;white-space:nowrap}
+@media(max-width:900px){.citex-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.citex-services-section{padding:58px 5%}.citex-services-grid{grid-template-columns:1fr;gap:16px}.services-cta{align-items:flex-start;flex-direction:column}.citex-service-card{padding:22px}}
+
 </style>
 </head>
 <body>
@@ -970,6 +988,7 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
             <nav>
                 <ul class="navbar-links" id="menuLinks">
                     <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
                     <li><a href="#videos">System Videos</a></li>
                     <li><a href="#gallery">Site Photos</a></li>
                     <li><a href="#about">About Us</a></li>
@@ -991,7 +1010,30 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
         </div>
     </section>
 
-    <!-- VIDEO PORTFOLIO SHOWCASE -->
+    
+    <!-- COMPANY SERVICES -->
+    <section class="citex-services-section" id="services">
+        <div class="section-title-box">
+            <span class="sub-title">What We Do</span>
+            <h2>Our Engineering & Infrastructure Services</h2>
+            <div class="title-line"></div>
+            <p class="services-intro">From vertical transportation and automated parking to industrial fabrication and turnkey project execution, CITEX provides integrated engineering solutions for commercial, residential and industrial requirements.</p>
+        </div>
+        <div class="citex-services-grid">
+            <article class="citex-service-card"><div class="service-icon">🛗</div><h3>Elevators & Lifts</h3><p>Passenger, freight, hospital, capsule and home lifts, hydraulic lifts, dumbwaiters and machine-room or machine-room-less lift systems.</p><ul><li>Design coordination and supply</li><li>Installation, testing and commissioning</li><li>Modernization, repair and servicing</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">🅿️</div><h3>Automated Car Parking</h3><p>Space-saving mechanical and automated parking solutions for residential, commercial and infrastructure projects.</p><ul><li>Multi-level and stack parking systems</li><li>Mechanical and puzzle parking solutions</li><li>Installation and maintenance</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">🚶</div><h3>Escalators & Moving Walkways</h3><p>Vertical and horizontal people-movement systems for buildings and public or commercial facilities.</p><ul><li>Escalators and travelators</li><li>Moving walkway systems</li><li>Installation and lifecycle support</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">🏗️</div><h3>Structural & Steel Fabrication</h3><p>Fabrication and erection work for industrial, commercial and infrastructure applications.</p><ul><li>Structural and industrial steel works</li><li>Sheds, platforms and staircases</li><li>Railings, pipelines and welding works</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">⚙️</div><h3>Industrial & Mechanical Works</h3><p>Mechanical fabrication, equipment installation and execution support for industrial facilities.</p><ul><li>Cutting, welding and machining</li><li>Plant and machinery installation</li><li>Industrial dismantling and maintenance</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">🔌</div><h3>Electrical, Mechanical & Automation</h3><p>Integrated electrical and mechanical installation and automation support for engineering projects.</p><ul><li>Electrical and mechanical systems</li><li>Automation and control solutions</li><li>Testing and technical support</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">📐</div><h3>Engineering Consultancy & EPC</h3><p>Technical planning, project coordination and end-to-end execution support based on project requirements.</p><ul><li>Engineering consultancy</li><li>Project management</li><li>EPC and turnkey project execution</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">🧰</div><h3>Maintenance, AMC & Spare Parts</h3><p>After-installation support to help keep equipment and engineering systems reliable and operational.</p><ul><li>Preventive and corrective maintenance</li><li>Annual Maintenance Contracts (AMC)</li><li>Equipment, components and spare parts supply</li></ul></article>
+            <article class="citex-service-card"><div class="service-icon">📦</div><h3>Engineering Products & Trading</h3><p>Procurement, sourcing, marketing, distribution and supply of engineering products and allied equipment.</p><ul><li>Lift and parking components</li><li>Machinery, tools and hardware</li><li>Fabrication materials and allied goods</li></ul></article>
+        </div>
+        <div class="services-cta"><p>Have a project requirement? Tell us what you need.</p><a href="#contact" class="btn-primary">Discuss Your Project</a></div>
+    </section>
+
+<!-- VIDEO PORTFOLIO SHOWCASE -->
     <section class="video-showcase" id="videos">
         <div class="section-title-box">
             <span class="sub-title">Live Operation</span>
@@ -1127,7 +1169,7 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
                 <div class="title-line-left"></div>
                 
                 <p class="about-desc">
-                    Welcome to <strong>CITEX INFRASTRUCTURE PRIVATE LIMITED</strong>. We are a premier multi-skilled engineering firm specializing in the end-to-end execution of automated multi-level car parking systems and industrial elevator infrastructure. From receiving structural designs to manufacturing precise mechanical layers, site installation, and comprehensive technical operations, we handle it all.
+                    Welcome to <strong>CITEX INFRATECH AUTOMATION PRIVATE LIMITED</strong>. We undertake a broad range of engineering and infrastructure activities, including elevators and lifts, escalators, automated car parking systems, structural and steel fabrication, industrial mechanical works, electrical and mechanical installation, automation solutions, engineering consultancy, project management, EPC and turnkey execution, maintenance, AMC and supply of allied engineering products. Our services support residential, commercial, industrial and infrastructure projects.
                 </p>
                 
                 <div class="owner-badge">
@@ -1171,7 +1213,7 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
 <section id="team-hierarchy" class="team-hierarchy-section" >
     <div class="hierarchy-title-box" >
         <span class="sub-title" >Corporate Structure</span>
-        <h2 >CITEX INFRASTRUCTURE PRIVATE LIMITED Management Hierarchy</h2>
+        <h2 >CITEX INFRATECH AUTOMATION PRIVATE LIMITED Management Hierarchy</h2>
         <div class="title-line" ></div>
     </div>
 
@@ -1266,10 +1308,15 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
                     <div class="input-group">
                         <label for="solution">Required Infrastructure System</label>
                         <select id="solution">
-                            <option value="tower">Multi-Level Tower Parking System</option>
-                            <option value="puzzle">Automated Puzzle Grid Configurations</option>
-                            <option value="elevator">Heavy Industrial Freight Lifts</option>
-                            <option value="amc">Long-Term Maintenance Contracts (AMC)</option>
+                            <option value="lifts">Elevators & Lift Systems</option>
+                            <option value="parking">Automated Car Parking Systems</option>
+                            <option value="escalators">Escalators & Moving Walkways</option>
+                            <option value="fabrication">Structural & Steel Fabrication</option>
+                            <option value="industrial">Industrial & Mechanical Works</option>
+                            <option value="automation">Electrical, Mechanical & Automation</option>
+                            <option value="epc">Engineering Consultancy, EPC & Turnkey Projects</option>
+                            <option value="amc">Maintenance, AMC & Spare Parts</option>
+                            <option value="trading">Engineering Products & Trading</option>
                         </select>
                     </div>
                     <div class="input-group">
