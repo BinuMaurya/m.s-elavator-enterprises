@@ -1131,6 +1131,133 @@ header{z-index:5}
 @media(max-width:850px) { .gallery-container { grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:220px; } }
 @media(max-width:650px) { .video-showcase,.photo-gallery { padding:62px 5%; } .video-grid,.gallery-container { grid-template-columns:1fr; } .gallery-container { grid-auto-rows:245px; } .gallery-item.tall { grid-row:span 1; } .video-info { padding:18px; } }
 
+
+/* CITEX premium media gallery refinement */
+.video-showcase {
+    position:relative;
+    isolation:isolate;
+    padding:100px 6%;
+    background:radial-gradient(ellipse at 80% 0%,rgba(36,91,151,.32),transparent 42%),linear-gradient(145deg,#06172f 0%,#0a2b50 58%,#071b35 100%);
+    color:#fff;
+    overflow:hidden;
+}
+.video-showcase:before {
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.18;
+    background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+    background-size:48px 48px;
+    mask-image:linear-gradient(to bottom,black,transparent 90%);
+}
+.video-showcase .section-title-box h2 { color:#fff; }
+.video-showcase .section-title-box .sub-title { color:#ffad5a; letter-spacing:3px; }
+.video-showcase .title-line { background:linear-gradient(90deg,#ff9b42,#ffd09b); }
+.video-showcase .showcase-intro { color:#c6d5e7; }
+.video-grid {
+    max-width:1280px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:28px;
+}
+.video-card {
+    position:relative;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:18px;
+    background:linear-gradient(160deg,#fff 0%,#f2f6fb 100%);
+    box-shadow:0 18px 44px rgba(0,0,0,.24);
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.video-card:before {
+    content:"";position:absolute;top:0;left:22px;right:22px;height:3px;z-index:2;
+    background:linear-gradient(90deg,#f28b32,#ffd09b);border-radius:0 0 5px 5px;
+}
+.video-card:hover { transform:translateY(-7px);box-shadow:0 25px 55px rgba(0,0,0,.34);border-color:rgba(255,173,90,.55); }
+.video-wrapper { position:relative;aspect-ratio:16/9;background:#020b18; }
+.video-wrapper:after {
+    content:"";position:absolute;inset:0;pointer-events:none;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.video-wrapper video { width:100%;height:100%;object-fit:cover;display:block;background:#020b18; }
+.video-info { min-height:126px;padding:23px 25px 26px; }
+.video-info h3 { font-size:1.13rem;line-height:1.35;letter-spacing:.1px;color:#092e60;margin:0 0 10px; }
+.video-info p { color:#65758a;font-size:.94rem;line-height:1.7; }
+.photo-gallery {
+    padding:100px 6%;
+    background:linear-gradient(180deg,#fff 0%,#f1f5fa 100%);
+}
+.photo-gallery .section-title-box { margin-bottom:48px; }
+.gallery-container {
+    max-width:1280px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    grid-auto-rows:260px;
+    gap:20px;
+}
+.gallery-item {
+    position:relative;
+    border-radius:17px;
+    border:1px solid rgba(9,46,96,.1);
+    background:#092e60;
+    box-shadow:0 12px 30px rgba(8,35,70,.12);
+    cursor:zoom-in;
+    isolation:isolate;
+}
+.gallery-item:after {
+    content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(4,19,40,.02) 25%,rgba(4,19,40,.12) 48%,rgba(4,19,40,.88) 100%);
+    transition:opacity .25s ease;
+}
+.gallery-item img {
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    object-fit:cover;
+    transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .35s ease;
+}
+.gallery-item:hover img { transform:scale(1.07);filter:saturate(1.08); }
+.gallery-item:hover:after { opacity:.92; }
+.gallery-item .img-overlay {
+    z-index:1;
+    padding:58px 22px 22px;
+    background:linear-gradient(transparent,rgba(3,17,37,.08));
+    transition:padding .25s ease;
+}
+.gallery-item .img-overlay h4 {
+    font-size:1.08rem;
+    font-weight:750;
+    letter-spacing:.1px;
+    margin:0 0 7px;
+    text-shadow:0 2px 12px rgba(0,0,0,.24);
+}
+.gallery-item .img-overlay p { color:rgba(239,246,255,.86);font-size:.88rem;line-height:1.5; }
+.gallery-item:before {
+    content:"VIEW PHOTO  ↗";
+    position:absolute;top:17px;right:17px;z-index:2;
+    padding:7px 11px;border:1px solid rgba(255,255,255,.38);
+    border-radius:999px;background:rgba(5,24,49,.48);
+    color:#fff;font-size:.65rem;font-weight:800;letter-spacing:1.1px;
+    opacity:0;transform:translateY(-5px);transition:all .25s ease;
+    backdrop-filter:blur(8px);
+}
+.gallery-item:hover:before { opacity:1;transform:translateY(0); }
+.gallery-item.tall { grid-row:span 2; }
+#lightbox { backdrop-filter:blur(10px);background:rgba(2,10,23,.94); }
+#lightbox .lightbox-content { max-width:min(92vw,1400px);max-height:88vh;object-fit:contain;border-radius:12px;box-shadow:0 24px 70px rgba(0,0,0,.45); }
+@media(max-width:900px) {
+    .video-showcase,.photo-gallery { padding:78px 5%; }
+    .gallery-container { grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:230px; }
+}
+@media(max-width:650px) {
+    .video-showcase,.photo-gallery { padding:64px 5%; }
+    .video-grid { grid-template-columns:1fr;gap:22px; }
+    .video-info { min-height:0;padding:19px 20px 22px; }
+    .gallery-container { grid-template-columns:1fr 1fr;grid-auto-rows:185px;gap:12px; }
+    .gallery-item.tall { grid-row:span 2; }
+    .gallery-item .img-overlay { padding:38px 12px 13px; }
+    .gallery-item .img-overlay h4 { font-size:.9rem; }
+    .gallery-item .img-overlay p { font-size:.76rem; }
+    .gallery-item:before { top:9px;right:9px;padding:5px 7px;font-size:.56rem; }
+}
+@media(max-width:390px) {
+    .gallery-container { grid-template-columns:1fr;grid-auto-rows:230px; }
+    .gallery-item.tall { grid-row:span 1; }
+}
+
 </style>
 </head>
 <body>
@@ -1257,7 +1384,7 @@ header{z-index:5}
         <div class="video-grid">
             <div class="video-card">
                 <div class="video-wrapper">
-                    <video controls muted loop>
+                    <video controls muted playsinline preload="metadata">
                         <source src="WhatsApp Video 2026-06-23 at 02.13.31.mp4" type="video/mp4">
                     </video>
                 </div>
@@ -1269,7 +1396,7 @@ header{z-index:5}
 
             <div class="video-card">
                 <div class="video-wrapper">
-                    <video controls muted loop>
+                    <video controls muted playsinline preload="metadata">
                         <source src="WhatsApp Video 2026-06-23 at 03.45.56.mp4" type="video/mp4">
                     </video>
                 </div>
@@ -1281,7 +1408,7 @@ header{z-index:5}
 
             <div class="video-card">
                 <div class="video-wrapper">
-                    <video controls muted loop>
+                    <video controls muted playsinline preload="metadata">
                         <source src="WhatsApp Video 2026-06-23 at 03.40.54.mp4" type="video/mp4">
                     </video>
                 </div>
@@ -1293,7 +1420,7 @@ header{z-index:5}
 
             <div class="video-card">
                 <div class="video-wrapper">
-                    <video controls muted loop>
+                    <video controls muted playsinline preload="metadata">
                         <source src="WhatsApp Video 2026-06-20 at 00.22.00.mp4" type="video/mp4">
                     </video>
                 </div>
@@ -1316,7 +1443,7 @@ header{z-index:5}
 
         <div class="gallery-container">
             <div class="gallery-item tall">
-                <img src="images/1.jpeg" alt="Vertical Shaft">
+                <img src="images/1.jpeg" alt="Vertical Shaft" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Vertical Infrastructure</h4>
                     <p>Deep structure alignment</p>
@@ -1324,7 +1451,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/2.jpeg" alt="Pulley Grid">
+                <img src="images/2.jpeg" alt="Pulley Grid" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Heavy Pulley Arrays</h4>
                     <p>Mechanical Lifters Engineering</p>
@@ -1332,7 +1459,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/3.jpeg" alt="Control Panel Photo">
+                <img src="images/3.jpeg" alt="Control Panel Photo" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Automation Grid</h4>
                     <p>Circuit relays & safety limits</p>
@@ -1340,7 +1467,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/4.jpeg" alt="Rail tracks">
+                <img src="images/4.jpeg" alt="Rail tracks" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Shuttle Tracks</h4>
                     <p>Floor alignment safety checks</p>
@@ -1348,7 +1475,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/5.jpeg" alt="Concrete Shaft Depth">
+                <img src="images/5.jpeg" alt="Concrete Shaft Depth" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Foundation Pit</h4>
                     <p>Structural anchoring stability</p>
@@ -1356,7 +1483,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/6.jpeg" alt="Corridor Layout">
+                <img src="images/6.jpeg" alt="Corridor Layout" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Modular Storage Bays</h4>
                     <p>Flanked by blue storage modules</p>
@@ -1364,7 +1491,7 @@ header{z-index:5}
             </div>
 
             <div class="gallery-item">
-                <img src="images/7.jpeg" alt="Dense Structure">
+                <img src="images/7.jpeg" alt="Dense Structure" loading="lazy" decoding="async">
                 <div class="img-overlay">
                     <h4>Frame Assembly</h4>
                     <p>Multi-car allocation footprint</p>
