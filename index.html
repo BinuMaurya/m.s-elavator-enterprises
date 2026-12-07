@@ -1284,6 +1284,107 @@ header{z-index:5}
     .gallery-item, .gallery-item img, .video-card { transition: none !important; }
 }
 
+
+/* CITEX mobile-first finishing pass: navigation, spacing, touch targets and CTA */
+html { scroll-behavior:smooth; scroll-padding-top:88px; }
+body { overflow-x:hidden; -webkit-text-size-adjust:100%; }
+img,video,iframe { max-width:100%; }
+button,a,input,select,textarea { -webkit-tap-highlight-color:transparent; }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+    outline:3px solid #ffad5a; outline-offset:3px;
+}
+@media(max-width:767px) {
+    header {
+        position:fixed; top:0; left:0; right:0; width:100%;
+        min-height:70px; padding:9px 4.5%;
+        display:flex; flex-wrap:nowrap; justify-content:space-between; align-items:center;
+        gap:10px; background:rgba(5,24,52,.96);
+        border-bottom:1px solid rgba(255,255,255,.1);
+        box-shadow:0 8px 26px rgba(0,0,0,.16);
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    }
+    .logo { min-width:0; gap:8px; }
+    .logo-box { padding:5px 8px; max-width:58vw; }
+    .logo-box img { height:43px; max-width:52vw; }
+    nav { flex:0 0 auto; margin-left:auto; gap:8px; }
+    .menu-toggle-btn {
+        display:grid; place-items:center; width:46px; height:46px;
+        border:1px solid rgba(255,255,255,.22); border-radius:12px;
+        background:rgba(255,255,255,.08); color:#fff; font-size:1.55rem;
+    }
+    .navbar-links {
+        position:absolute; top:calc(100% + 8px); left:auto; right:4%;
+        width:min(92vw,370px); max-height:calc(100dvh - 95px);
+        overflow-y:auto; overscroll-behavior:contain;
+        padding:12px; gap:7px; border:1px solid rgba(255,255,255,.12);
+        border-radius:16px; background:rgba(5,24,52,.98);
+        box-shadow:0 22px 55px rgba(0,0,0,.38);
+        backdrop-filter:blur(18px);
+    }
+    .navbar-links li a {
+        display:flex; align-items:center; justify-content:flex-start;
+        min-height:46px; padding:12px 14px; text-align:left;
+        border:1px solid rgba(255,255,255,.08);
+        border-radius:10px; background:rgba(255,255,255,.045);
+        color:#f5f8fc; font-size:.94rem; letter-spacing:.2px;
+    }
+    .navbar-links li a:active { background:rgba(232,117,19,.2); }
+    .nav-whatsapp-btn { display:none !important; }
+    .hero { min-height:760px; height:auto; }
+    .hero-content { padding-top:155px; padding-bottom:105px; }
+    section[id] { scroll-margin-top:82px; }
+    .section-title-box { padding-left:2px; padding-right:2px; margin-bottom:28px; }
+    .section-title-box h2 { font-size:clamp(1.65rem,7vw,2.25rem); line-height:1.18; }
+    .section-title-box .sub-title { letter-spacing:1.8px; }
+    .citex-services-section,.citex-industries,.citex-projects,.citex-why,
+    .citex-process,.citex-quality,.about-section,.team-hierarchy-section,
+    .contact-section { padding:62px 5%; }
+    .citex-services-grid,.video-grid { grid-template-columns:1fr; }
+    .citex-service-card,.video-card,.contact-form-box { border-radius:15px; }
+    .citex-service-card { min-height:0; }
+    .contact-container { gap:28px; }
+    .contact-form-box { padding:21px 17px; }
+    .input-group input,.input-group select,.input-group textarea {
+        min-height:48px; width:100%; font-size:16px; border-radius:9px;
+    }
+    .input-group textarea { min-height:125px; }
+    .submit-btn,.btn-primary { min-height:49px; }
+    .contact-details-list { overflow-wrap:anywhere; }
+    .profile-card-horizontal { gap:18px; padding:20px; }
+    .profile-img-horizontal { flex:0 0 auto; }
+    .gallery-container { grid-template-columns:1fr 1fr; grid-auto-rows:190px; gap:12px; }
+    .gallery-item.tall { grid-row:span 2; }
+    .video-showcase,.photo-gallery { padding:66px 5%; }
+    .video-info { min-height:0; }
+    footer { padding:28px 6% 105px; font-size:.84rem; line-height:1.65; }
+    .whatsapp-float { display:none !important; }
+    .citex-mobile-actions {
+        position:fixed; left:0; right:0; bottom:0; z-index:10001;
+        display:grid; grid-template-columns:1fr 1.15fr; gap:10px;
+        padding:10px max(14px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));
+        background:rgba(255,255,255,.97); border-top:1px solid #dce4ee;
+        box-shadow:0 -8px 28px rgba(5,27,55,.13);
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    }
+    .citex-mobile-actions a {
+        display:flex; align-items:center; justify-content:center; gap:8px;
+        min-height:47px; border-radius:11px; text-decoration:none;
+        font-size:.94rem; font-weight:800; letter-spacing:.15px;
+    }
+    .citex-mobile-call { color:#092e60; background:#edf3fa; border:1px solid #d6e1ef; }
+    .citex-mobile-wa { color:#062b19; background:#25d366; box-shadow:0 5px 14px rgba(37,211,102,.2); }
+}
+@media(max-width:390px) {
+    .hero-content { padding-left:5%; padding-right:5%; }
+    .gallery-container { grid-template-columns:1fr; grid-auto-rows:230px; }
+    .gallery-item.tall { grid-row:span 1; }
+    .profile-card-horizontal { flex-direction:column; align-items:center; text-align:center; }
+}
+@media(min-width:768px) {
+    .citex-mobile-actions { display:none; }
+    header { position:absolute; }
+}
+
 </style>
 </head>
 <body>
@@ -1318,7 +1419,7 @@ header{z-index:5}
                     <li><a href="#contact">Contact Us</a></li>
                 </ul>
                 <!-- Mobile Menu Button -->
-                <button class="menu-toggle-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+                <button class="menu-toggle-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-controls="menuLinks" aria-expanded="false">☰</button>
             </nav>
             <a class="nav-whatsapp-btn" href="https://wa.me/918600499004?text=Hello%20CITEX%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with CITEX on WhatsApp">WhatsApp Us</a>
         </header>
@@ -1686,6 +1787,12 @@ header{z-index:5}
 
     <a class="whatsapp-float" href="https://wa.me/918600499004?text=Hello%20CITEX%2C%20I%20am%20interested%20in%20your%20engineering%20services." target="_blank" rel="noopener" aria-label="Chat with CITEX on WhatsApp"><span class="wa-icon">◉</span><span>Chat on WhatsApp</span></a>
 
+
+    <div class="citex-mobile-actions" aria-label="Quick contact actions">
+        <a class="citex-mobile-call" href="tel:+918600499004">☎ Call Now</a>
+        <a class="citex-mobile-wa" href="https://wa.me/918600499004?text=Hello%20CITEX%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+
     <footer>
         <p>&copy; 2026 CITEX INFRATECH AUTOMATION PRIVATE LIMITED | Engineering • Infrastructure • Automation. All Rights Reserved.</p>
     </footer>
@@ -1698,12 +1805,14 @@ header{z-index:5}
 
         menuBtn.addEventListener('click', () => {
             menuLinks.classList.toggle('active');
+            menuBtn.setAttribute('aria-expanded', menuLinks.classList.contains('active') ? 'true' : 'false');
         });
 
         // Close menu on click of a link (Mobile UX helper)
         document.querySelectorAll('.navbar-links li a').forEach(link => {
             link.addEventListener('click', () => {
                 menuLinks.classList.remove('active');
+                menuBtn.setAttribute('aria-expanded', 'false');
             });
         });
 
