@@ -1454,6 +1454,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .citex-mobile-actions a { font-size:14px; }
   .citex-quality-points>div { padding:14px 12px; gap:10px; }
 }
+
+/* Targeted fix for Quality & Safety mobile CTA and numbered rows */
+@media (max-width:767px) {
+  #quality { display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:24px !important; }
+  #quality .citex-quality-copy { display:block !important; width:100% !important; min-width:0 !important; }
+  #quality .citex-quality-copy .btn-primary {
+    display:flex !important; align-items:center !important; justify-content:center !important;
+    width:100% !important; max-width:100% !important; min-width:0 !important;
+    min-height:54px !important; height:auto !important; box-sizing:border-box !important;
+    margin:20px 0 0 !important; padding:14px 16px !important;
+    white-space:normal !important; overflow-wrap:break-word !important;
+    word-break:normal !important; text-align:center !important; line-height:1.35 !important;
+    font-size:15px !important;
+  }
+  #quality .citex-quality-points { display:grid !important; grid-template-columns:minmax(0,1fr) !important; width:100% !important; min-width:0 !important; }
+  #quality .citex-quality-points > div {
+    display:flex !important; flex-direction:row !important; align-items:center !important;
+    justify-content:flex-start !important; gap:14px !important;
+    width:100% !important; min-width:0 !important; max-width:100% !important;
+    box-sizing:border-box !important; padding:16px 14px !important;
+  }
+  #quality .citex-quality-points > div > strong {
+    display:block !important; flex:0 0 38px !important; width:38px !important;
+    min-width:38px !important; text-align:center !important; white-space:nowrap !important;
+    overflow:visible !important; font-size:20px !important; line-height:1.2 !important;
+  }
+  #quality .citex-quality-points > div > span {
+    display:block !important; flex:1 1 auto !important; min-width:0 !important;
+    white-space:normal !important; overflow-wrap:break-word !important; line-height:1.45 !important;
+  }
+}
 </style>
 <meta name="description" content="CITEX INFRATECH AUTOMATION PRIVATE LIMITED provides engineering, elevators, automated parking, fabrication, automation, EPC and maintenance solutions in India.">
 </head>
