@@ -1398,6 +1398,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .owner-highlight strong{color:#0b2c52;font-size:16px}
 .owner-highlight span{color:#53657a;font-size:14px}
 @media(max-width:600px){.owner-profile-expanded{font-size:14px}.owner-profile-expanded h4{font-size:16px}.owner-highlight{padding:13px}}
+
+/* Responsive contact action cards */
+.citex-contact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:620px;margin:22px 0;align-items:stretch}
+.citex-contact-actions a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-width:0;min-height:112px;padding:18px 14px;border-radius:12px;text-align:center;text-decoration:none;font-weight:800;line-height:1.35;overflow-wrap:anywhere;transition:transform .2s ease,box-shadow .2s ease}
+.citex-contact-actions a:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(8,38,75,.14)}
+.citex-contact-actions a span:first-of-type{font-size:22px;line-height:1}
+.citex-contact-actions a strong{font-size:14px;font-weight:700}
+.citex-call-link{background:#fff;color:#092e60;border:1px solid #d8e2ef}
+.citex-email-link{background:#ed861f;color:#fff}
+@media(max-width:560px){.citex-contact-actions{grid-template-columns:1fr;max-width:100%}.citex-contact-actions a{min-height:88px}}
 </style>
 <meta name="description" content="CITEX INFRATECH AUTOMATION PRIVATE LIMITED provides engineering, elevators, automated parking, fabrication, automation, EPC and maintenance solutions in India.">
 </head>
@@ -1776,7 +1786,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
                 </div>
             </div>
 
-            <div class="citex-contact-actions"><a class="citex-call-link" href="tel:+918600499004">Call +91 86004 99004</a><a class="citex-email-link" href="mailto:surajmishra@citex.com">Email CITEX</a></div><div class="contact-form-box">
+            <div class="citex-contact-actions" aria-label="Contact CITEX"><a class="citex-call-link" href="tel:+918600499004"><span aria-hidden="true">☎</span><span>Call CITEX</span><strong>+91 86004 99004</strong></a><a class="citex-email-link" href="mailto:citex29@gmail.com?subject=CITEX%20Enquiry"><span aria-hidden="true">✉</span><span>Email CITEX</span><strong>citex29@gmail.com</strong></a></div><div class="contact-form-box">
                 <form id="citexWhatsAppForm" action="#" method="POST">
                     <div class="input-group">
                         <label for="name">Full Name / Enterprise Label</label>
