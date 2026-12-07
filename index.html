@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="theme-color" content="#092e60">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CITEX INFRASTRUCTURE PRIVATE LIMITED | Premium Automated Parking Infrastructure</title>
     <style>
@@ -905,7 +907,41 @@
                 grid-template-columns: 1fr 1fr;
             }
         }
-    </style>
+    
+/* CITEX professional corporate theme */
+:root{--accent-color:#e87513;--card-bg:#fff;--border-color:#dbe3ec;--citex-navy:#092e60;--citex-blue:#07549a;--citex-orange:#e87513}
+body{background:#f3f6fa;color:#172b45}
+.hero-overlay{background:linear-gradient(115deg,rgba(5,24,52,.92),rgba(5,24,52,.55))}
+header{background:linear-gradient(to bottom,rgba(5,24,52,.9),transparent)}
+.logo-box{background:rgba(255,255,255,.97);padding:8px 14px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.logo-box img{height:52px;width:auto;max-width:min(42vw,270px);object-fit:contain}
+.brand-name{display:none}
+nav a:hover,.section-title-box .sub-title,.hierarchy-title-box .sub-title{color:var(--citex-orange)}
+.tagline{color:#ff9a3d;border-left-color:#ff9a3d}
+.btn-primary,.submit-btn{background:var(--citex-orange);color:#fff;box-shadow:0 6px 18px rgba(232,117,19,.25)}
+.btn-primary:hover,.submit-btn:hover{background:var(--citex-navy)}
+.video-showcase,.contact-section,.team-hierarchy-section{background:#eaf0f6;color:#172b45}
+.photo-gallery,.about-section{background:#f7f9fc;color:#172b45}
+.section-title-box h2,.hierarchy-title-box h2,.about-text-block h2,.contact-info-block h3{color:var(--citex-navy)}
+.video-card,.stat-card,.profile-card-horizontal,.supervisor-card{background:#fff;color:#172b45;border:1px solid #dce4ee;box-shadow:0 12px 28px rgba(9,46,96,.08)}
+.video-info h3,.stat-card h4,.profile-details-horizontal h3,.supervisor-details h4,.labour-showcase-card h3{color:var(--citex-navy)}
+.video-info p,.stat-card p,.about-desc,.profile-bio,.supervisor-details p,.hierarchy-subtitle,.labour-showcase-card p{color:#52657c}
+.stat-number,.company-tag{color:var(--citex-blue)}
+.stat-card.highlight{background:#fff7ef;border-color:#f3c49d}
+.node-badge{background:var(--citex-navy);color:#fff;box-shadow:0 4px 14px rgba(9,46,96,.18);border:1px solid var(--citex-orange)}
+.premium-border{border:2px solid var(--citex-orange);box-shadow:0 8px 24px rgba(232,117,19,.1)}
+.owner-badge,.labour-showcase-card,.contact-form-box{background:#fff;border:1px solid #dce4ee;box-shadow:0 12px 28px rgba(9,46,96,.06)}
+.owner-info h4,.input-group label{color:var(--citex-navy)}
+.owner-info p,.contact-info-block .info-text,.contact-details-list{color:#52657c}
+.input-group label{font-weight:600}
+.input-group input,.input-group select,.input-group textarea{background:#f8fafc;color:#172b45;border:1px solid #cbd5e1}
+footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--citex-orange)}
+.navbar-links{background:var(--citex-navy)}
+.navbar-links li a{background:rgba(255,255,255,.08);border-color:rgba(232,117,19,.5)}
+.title-line,.title-line-left{background:var(--citex-orange)}
+.hierarchy-flow-line{color:var(--citex-orange)}
+
+</style>
 </head>
 <body>
 
@@ -919,7 +955,7 @@
         <header>
             <!-- Left Side: Logo & Brand Name -->
             <div class="logo-box">
-                <img src="logo.png" alt="M.S Logo" onerror="this.style.display='none';">
+                <img src="logo.svg" alt="CITEX Infratech Automation Private Limited logo">
                 <span class="brand-name">
                     M.S <span >ELEVATORS</span>
                 </span>
@@ -941,7 +977,7 @@
         </header>
 
         <div class="hero-content">
-            <span class="tagline">CITEX INFRASTRUCTURE PRIVATE LIMITED Infrastructure</span>
+            <span class="tagline">CITEX INFRATECH AUTOMATION</span>
             <h1>High-Tech Automated <br>Parking Solutions</h1>
             <p>We receive orders, manufacture precision mechanical layers, perform site execution, and provide premium maintenance operations.</p>
             <div class="btn-group">
