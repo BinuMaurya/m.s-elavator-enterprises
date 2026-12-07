@@ -964,14 +964,25 @@ footer{background:var(--citex-navy);color:#dbe7f5;border-top:3px solid var(--cit
 @media(max-width:900px){.citex-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.citex-services-section{padding:58px 5%}.citex-services-grid{grid-template-columns:1fr;gap:16px}.services-cta{align-items:flex-start;flex-direction:column}.citex-service-card{padding:22px}}
 
+
+/* Static premium CITEX hero: no moving vehicle footage */
+.hero{min-height:720px;height:100vh;background:radial-gradient(ellipse at 82% 38%,rgba(232,117,19,.18),transparent 34%),radial-gradient(ellipse at 72% 78%,rgba(28,91,153,.38),transparent 42%),linear-gradient(118deg,#06172f 0%,#092e60 52%,#071a34 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent 0%,#000 55%,#000 100%)}
+.hero::after{content:"";position:absolute;z-index:1;pointer-events:none;width:min(48vw,650px);height:min(48vw,650px);right:4%;top:52%;transform:translateY(-42%) rotate(-12deg);border:1px solid rgba(255,255,255,.16);border-radius:34px;box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 58px rgba(255,255,255,.02),inset 0 0 90px rgba(255,255,255,.04);background:linear-gradient(145deg,rgba(255,255,255,.08),transparent 55%)}
+.hero-overlay{background:linear-gradient(90deg,rgba(4,17,37,.35),rgba(4,17,37,.08) 72%,rgba(4,17,37,.25));z-index:2}
+.hero-content{position:relative;z-index:3;max-width:900px;padding-top:90px}
+.hero-content h1{font-size:clamp(2.8rem,6vw,5.8rem);line-height:1.08;letter-spacing:-1.5px}
+.hero-content h1 span{display:inline-block;color:#ffad66}
+.hero-content p{max-width:650px;color:#e2eaf5;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.8}
+header{z-index:5}
+@media(max-width:700px){.hero{min-height:680px}.hero::after{width:78vw;height:78vw;right:-28%;top:70%;opacity:.65}.hero-content{padding-top:105px}.hero-content h1{font-size:clamp(2.45rem,11vw,4rem)}}
+
 </style>
 </head>
 <body>
 
     <section class="hero" id="home">
-        <video autoplay loop muted playsinline class="hero-video">
-            <source src="WhatsApp Video 2026-06-23 at 02.13.31.mp4" type="video/mp4">
-        </video>
+        
         <div class="hero-overlay"></div>
 
         <!-- COMPLETE FIXED HEADER NAV BLOCK -->
