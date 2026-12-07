@@ -1408,6 +1408,52 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .citex-call-link{background:#fff;color:#092e60;border:1px solid #d8e2ef}
 .citex-email-link{background:#ed861f;color:#fff}
 @media(max-width:560px){.citex-contact-actions{grid-template-columns:1fr;max-width:100%}.citex-contact-actions a{min-height:88px}}
+
+/* Final mobile layout correction: prevent overlap, clipping and horizontal overflow */
+@media (max-width:767px) {
+  html,body { width:100%; max-width:100%; overflow-x:hidden; }
+  body { padding-bottom:104px; }
+  section,main,article,aside,div { min-width:0; }
+  section { scroll-margin-top:82px; }
+  .citex-industries,.citex-why,.citex-process,.citex-feedback,
+  .citex-quality,.citex-services-section,.video-showcase,.photo-gallery,
+  .contact-section,.about-section,.team-hierarchy-section {
+    width:100%; max-width:100%; box-sizing:border-box; overflow:hidden;
+    padding-left:5%; padding-right:5%;
+  }
+  .citex-quality { grid-template-columns:minmax(0,1fr); gap:26px; }
+  .citex-quality-copy,.citex-quality-points { width:100%; max-width:100%; min-width:0; }
+  .citex-quality-copy p,.citex-quality-points span,.citex-quality-points strong,
+  .citex-quality-copy h2 { overflow-wrap:anywhere; word-break:normal; }
+  .citex-quality-points { display:grid; grid-template-columns:minmax(0,1fr); }
+  .citex-quality-points>div { width:100%; max-width:100%; box-sizing:border-box; }
+  .citex-quality img,.citex-quality picture,.citex-quality svg,
+  .citex-quality video { display:block; width:100%; max-width:100%; height:auto; object-fit:contain; }
+  .citex-process-grid,.citex-industry-grid,.citex-why-grid,
+  .citex-services-grid,.citex-project-proof,.video-grid {
+    grid-template-columns:minmax(0,1fr); width:100%; max-width:100%;
+  }
+  .citex-process-grid>div,.citex-service-card,.citex-why-grid>div,
+  .citex-industry-grid>div { min-width:0; width:100%; box-sizing:border-box; }
+  .section-title-box,.section-title-box p,.citex-process p,
+  .citex-project-note,.services-intro { max-width:100%; overflow-wrap:anywhere; }
+  .citex-mobile-actions { position:fixed; left:0; right:0; bottom:0; z-index:10000;
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;
+    width:100%; box-sizing:border-box; padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.97); box-shadow:0 -5px 22px rgba(7,27,53,.12);
+  }
+  .citex-mobile-actions a,.citex-mobile-actions button { min-width:0; width:100%;
+    min-height:54px; display:flex; align-items:center; justify-content:center;
+    box-sizing:border-box; padding:10px 8px; text-align:center; white-space:normal;
+    overflow-wrap:anywhere; border-radius:12px; }
+  .citex-contact-actions { grid-template-columns:minmax(0,1fr); }
+  .citex-contact-actions a { width:100%; min-width:0; box-sizing:border-box; }
+}
+@media (max-width:380px) {
+  .citex-mobile-actions { gap:7px; padding-left:8px; padding-right:8px; }
+  .citex-mobile-actions a { font-size:14px; }
+  .citex-quality-points>div { padding:14px 12px; gap:10px; }
+}
 </style>
 <meta name="description" content="CITEX INFRATECH AUTOMATION PRIVATE LIMITED provides engineering, elevators, automated parking, fabrication, automation, EPC and maintenance solutions in India.">
 </head>
