@@ -1500,6 +1500,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .citex-maintenance{display:grid;grid-template-columns:1fr 1.15fr;gap:42px;align-items:center;padding:82px 7%;background:linear-gradient(130deg,#071b34,#103b64);color:#fff}.maintenance-copy h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:12px 0;color:#fff}.maintenance-copy p{color:#d4dfeb;line-height:1.8;margin:15px 0 24px}.maintenance-copy .sub-title{color:#d7b96f}.maintenance-options{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.maintenance-options article{padding:22px;border:1px solid rgba(215,185,111,.3);border-radius:13px;background:rgba(255,255,255,.06)}.maintenance-options b{color:#d7b96f}.maintenance-options h3{margin:10px 0;color:#fff}.maintenance-options p{margin:0;color:#d2dce8;line-height:1.6;font-size:.92rem}.citex-footer-inner{max-width:1200px;margin:auto;padding:34px 6%;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;text-align:left}.citex-footer-inner strong{color:#e0c47e}.citex-footer-inner p{color:#d0dbe8;line-height:1.65}.citex-footer-links,.citex-footer-contact{display:flex;flex-direction:column;gap:10px}.citex-footer-inner a{color:#fff;text-decoration:none}.citex-footer-inner a:hover{color:#e0c47e}.citex-footer-inner span{color:#c7d3e0;font-size:.9rem}.citex-footer-inner small{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);color:#bdcad8}.citex-services-section .citex-service-card:first-child{border:2px solid #c6a45c;box-shadow:0 15px 40px rgba(9,35,65,.12)}@media(max-width:760px){.citex-maintenance{grid-template-columns:1fr;padding:58px 5%;gap:25px}.maintenance-options{grid-template-columns:1fr 1fr}.citex-footer-inner{grid-template-columns:1fr;gap:18px;padding:28px 6%}.citex-footer-inner small{grid-column:1}}
 </style>
 <meta name="description" content="CITEX Infratech Automation Private Limited provides elevator and lift solutions, installation coordination, modernization, AMC and engineering support in India.">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"CITEX INFRATECH AUTOMATION PRIVATE LIMITED",
+  "url":"https://binumaurya.github.io/m.s-elavator-enterprises/",
+  "email":"surajmishra@citex.com",
+  "telephone":"+91 86004 99004",
+  "areaServed":"India",
+  "description":"Elevator and lift solutions, installation coordination, modernization, AMC and engineering support."
+}
+</script>
 </head>
 <body>
 
@@ -1906,6 +1918,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
                         <input type="email" id="email" required placeholder="name@company.com">
                     </div>
                     <div class="input-group">
+                        <label for="phone">Mobile Number</label>
+                        <input type="tel" id="phone" required inputmode="tel" pattern="[0-9+ -]{10,16}" placeholder="Enter mobile number">
+                    </div>
+                    <div class="input-group">
+                        <label for="buildingLocation">Building / Project Location</label>
+                        <input type="text" id="buildingLocation" placeholder="City and area">
+                    </div>
+                    <div class="input-group">
+                        <label for="buildingFloors">Number of Floors</label>
+                        <input type="text" id="buildingFloors" placeholder="Example: Ground + 8 floors">
+                    </div>
+                    <div class="input-group">
                         <label for="solution">Elevator / Service Requirement</label>
                         <select id="solution">
                             <option value="lifts">Passenger Lift</option><option value="home-lift">Home Lift</option><option value="hospital-lift">Hospital Lift</option><option value="goods-lift">Goods / Cargo Lift</option><option value="car-lift">Car Lift</option><option value="modernization">Lift Modernization</option>
@@ -2010,10 +2034,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
                 event.preventDefault();
                 const name = document.getElementById('name').value.trim();
                 const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const location = document.getElementById('buildingLocation').value.trim();
+                const floors = document.getElementById('buildingFloors').value.trim();
                 const solutionSelect = document.getElementById('solution');
                 const solution = solutionSelect.options[solutionSelect.selectedIndex].text;
                 const message = document.getElementById('msg').value.trim();
-                const enquiry = 'Hello CITEX, I would like to enquire about your services.\n\nName: ' + name + '\nEmail: ' + email + '\nService Required: ' + solution + '\nProject Details: ' + (message || 'Please contact me to discuss the requirements.');
+                const enquiry = 'Hello CITEX, I would like to enquire about elevator / lift services.\n\nName: ' + name + '\nMobile: ' + phone + '\nEmail: ' + email + '\nBuilding Location: ' + (location || 'To be shared') + '\nNumber of Floors: ' + (floors || 'To be shared') + '\nService Required: ' + solution + '\nProject Details: ' + (message || 'Please contact me to discuss the requirements.');
                 window.open('https://wa.me/918600499004?text=' + encodeURIComponent(enquiry), '_blank', 'noopener,noreferrer');
             });
         }
