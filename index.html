@@ -1526,6 +1526,64 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(max-width:850px){.citex-case-grid{grid-template-columns:repeat(2,1fr)}.citex-trust-dashboard{grid-template-columns:repeat(2,1fr)}.citex-support-portal{grid-template-columns:1fr}}
 @media(max-width:600px){.citex-case-grid{grid-template-columns:1fr;padding:0 16px}.citex-case-card img{height:190px}.citex-trust-dashboard{padding:0 16px;gap:9px}.citex-trust-dashboard article{padding:16px 10px}.citex-trust-dashboard strong{font-size:1.25rem}.citex-support-portal{margin:22px 14px;padding:20px}.citex-project-modal-panel{padding:18px}.citex-back-top{right:14px;bottom:84px}}
 @media(prefers-reduced-motion:reduce){.citex-reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* CITEX professional light corporate background refresh */
+:root {
+  --accent-color: #b89245;
+  --card-bg: #ffffff;
+  --border-color: #dce3ec;
+  --citex-ink: #172b46;
+  --citex-muted: #5d6b7d;
+  --citex-surface: #ffffff;
+  --citex-page: #f3f6fa;
+}
+body { background: var(--citex-page); color: var(--citex-ink); }
+.video-showcase, .team-hierarchy-section, .contact-section {
+  background: #e9eef5 !important;
+  color: var(--citex-ink);
+}
+.photo-gallery, .about-section { background: #f7f9fc !important; color: var(--citex-ink); }
+.video-card, .stat-card, .profile-card-horizontal, .supervisor-card,
+.owner-badge, .contact-form-box, .labour-showcase-card,
+.citex-case-card, .citex-support-portal, .citex-service-detail,
+.citex-trust-dashboard article, .citex-faq details {
+  background: #ffffff !important;
+  color: var(--citex-ink);
+  border-color: #dce3ec;
+  box-shadow: 0 12px 30px rgba(23,43,70,.07);
+}
+.video-info h3, .section-title-box h2, .hierarchy-title-box h2,
+.profile-details-horizontal h3, .owner-info h4, .stat-card h4,
+.supervisor-details h4, .labour-showcase-card h3,
+.contact-info-block h3, .citex-faq summary,
+.citex-case-card h3, .citex-support-portal h3,
+.citex-service-detail h3 { color: var(--citex-ink) !important; }
+.video-info p, .about-desc, .owner-info p, .stat-card p,
+.hierarchy-subtitle, .profile-bio, .supervisor-details p,
+.labour-showcase-card p, .info-text, .citex-faq p,
+.citex-case-card p, .citex-support-portal p, .citex-service-detail p {
+  color: var(--citex-muted) !important;
+}
+.input-group label { color: var(--citex-ink); }
+.input-group input, .input-group select, .input-group textarea {
+  background: #f7f9fc; color: var(--citex-ink); border-color: #cbd5e1;
+}
+.input-group input::placeholder, .input-group textarea::placeholder { color: #78879a; }
+.profile-card-horizontal { border: 1px solid #dce3ec; }
+.citex-review-honesty { background: #f7f9fc; color: var(--citex-ink); }
+.citex-review-honesty p { color: var(--citex-muted); }
+.citex-profile-cta { background: #ffffff; color: var(--citex-ink); }
+.citex-faq { background: #f3f6fa; color: var(--citex-ink); }
+.citex-faq details { border: 1px solid #dce3ec; }
+.citex-trust-proof { background: #ffffff; color: var(--citex-ink); border-color: #dce3ec; }
+footer { background: #102a49; color: #ffffff; }
+.hero { background: #102a49; }
+@media (max-width: 640px) {
+  .video-showcase, .photo-gallery, .about-section, .team-hierarchy-section, .contact-section {
+    padding-left: 5%; padding-right: 5%;
+  }
+}
+
 </style>
 <meta name="description" content="CITEX Infratech Automation Private Limited provides elevator and lift solutions, installation coordination, modernization, AMC and engineering support in India.">
 <script type="application/ld+json">
